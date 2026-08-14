@@ -1,9 +1,9 @@
 import { Link } from "react-router";
 import { useState, useEffect } from "react";
 
-import { getAccount } from "../api/users";
+import { getAccount } from "../API/users";
 import { useAuth } from "../auth/authcontext";
-import Reservations from "./Reservations";
+import Reservations from "./reservations";
 
 import "./account.css";
 

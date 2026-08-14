@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
-import { useAuth } from "../auth/AuthContext";
+import { useAuth } from "../auth/authcontext";
 import { useNavigate, useParams } from "react-router";
 
-import { getBook } from "../api/books";
-import { createReservation } from "../api/reservations";
+import { getBook } from "../API/book";
+import { createReservation } from "../API/reservations";
 
 /** Details about a single book */
 export default function Book() {

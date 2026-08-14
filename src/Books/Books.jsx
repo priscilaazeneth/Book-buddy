@@ -1,8 +1,8 @@
 import { Link } from "react-router";
 import { useState, useEffect } from "react";
-import { getBooks } from "../api/books";
+import { getBooks } from "../API/book";
 
-import "./books.css";
+import "./book.css";
 
 /** Page that displays all books in the catalog */
 export default function Books() {

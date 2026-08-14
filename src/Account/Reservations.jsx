@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import { deleteReservation, getReservations } from "../api/reservations";
+import { deleteReservation, getReservations } from "../API/reservations";
 import { useAuth } from "../auth/authcontext";
 
 /** List of all books that the user has reserved */
